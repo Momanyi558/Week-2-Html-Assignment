@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML5 Content & Form Enhancement</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 2rem;
+      line-height: 1.6;
+    }
+    header, section, footer {
+      margin-bottom: 2rem;
+    }
+    table, th, td {
+      border: 1px solid #aaa;
+      border-collapse: collapse;
+      padding: 8px;
+      text-align: left;
+    }
+    fieldset {
+      margin-bottom: 1.5rem;
+      padding: 1rem;
+    }
+    legend {
+      font-weight: bold;
+    }
+    label {
+      display: block;
+      margin-top: 1rem;
+    }
+    input, select, textarea {
+      width: 100%;
+      max-width: 400px;
+      padding: 0.5rem;
+      margin-top: 0.3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to Our Demo Page</h1>
+    <p>This page demonstrates advanced HTML5 elements including lists, tables, media, and form validation.</p>
+  </header>
+
+  <!-- Lists Section -->
+  <section>
+    <h2>Features of HTML5</h2>
+    <ul>
+      <li>Semantic tags like &lt;header&gt;, &lt;article&gt;, &lt;section&gt;</li>
+      <li>Native media support (audio, video)</li>
+      <li>Improved forms with validation</li>
+      <li>Cleaner code structure</li>
+    </ul>
+
+    <h3>Steps to Submit a Form</h3>
+    <ol>
+      <li>Fill in your details accurately.</li>
+      <li>Review your input.</li>
+      <li>Click the Submit button.</li>
+    </ol>
+  </section>
+
+  <!-- Table Section -->
+  <section>
+    <h2>Sample HTML Tags Reference</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Tag</th>
+          <th>Purpose</th>
+          <th>Example</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>&lt;video&gt;</td>
+          <td>Embeds a video</td>
+          <td>&lt;video controls&gt;...&lt;/video&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;form&gt;</td>
+          <td>Creates a form</td>
+          <td>&lt;form action=""&gt;...&lt;/form&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;ul&gt;</td>
+          <td>Unordered list</td>
+          <td>&lt;ul&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ul&gt;</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Media Section -->
+  <section>
+    <h2>Media in HTML5</h2>
+    <figure>
+      <figcaption>Sample Audio</figcaption>
+      <audio controls>
+        <source src="Nikita_Kering__-_Last_Name__Visualizer_(128k).m4a" type="audio/mpeg" />
+        Your browser does not support the audio element.
+      </audio>
+    </figure>
+
+    <figure>
+      <figcaption>Sample Video</figcaption>
+      <video width="320" height="240" controls>
+        <source src="12169937_1080_1920_24fps.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </figure>
+  </section>
+
+  <!-- Form Section -->
+  <section>
+    <h2>Contact & Registration Form</h2>
+    <form action="#" method="post" autocomplete="on">
+
+      <fieldset>
+        <legend>Personal Information</legend>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required minlength="3" placeholder="John Doe" />
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required placeholder="you@example.com" />
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required />
+      </fieldset>
+
+      <fieldset>
+        <legend>Account Details</legend>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required pattern="[a-zA-Z0-9]{5,}" placeholder="Min 5 alphanumeric chars" />
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required minlength="6" placeholder="At least 6 characters" />
+
+        <label for="role">Select Role:</label>
+        <select id="role" name="role" required>
+          <option value="">--Select--</option>
+          <option value="student">Student</option>
+          <option value="developer">Developer</option>
+          <option value="teacher">Teacher</option>
+        </select>
+      </fieldset>
+
+      <fieldset>
+        <legend>Feedback</legend>
+        <label for="comments">Comments:</label>
+        <textarea id="comments" name="comments" rows="5" placeholder="Share your thoughts..."></textarea>
+
+        <label>
+          <input type="checkbox" name="subscribe" checked readonly />
+          Subscribe to our newsletter (always checked)
+        </label>
+      </fieldset>
+
+      <input type="submit" value="Submit Form" />
+      <input type="reset" value="Reset" />
+
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 HTML5 Demo Page. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+
